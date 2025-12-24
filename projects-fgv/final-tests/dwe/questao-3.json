@@ -1,0 +1,17 @@
+{
+  "name": "meu-projeto-vue",
+  "version": "2.1.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "axios": "~1.4.0"
+  },
+  "devDependencies": {
+    "vite": "^4.4.5",
+    "vitest": "^0.34.1"
+  }
+}

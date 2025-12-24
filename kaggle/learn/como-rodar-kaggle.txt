@@ -1,0 +1,10 @@
+KGAT_197f8b5bf993f5698e516ced4ddd633d
+
+export KAGGLE_API_TOKEN=KGAT_197f8b5bf993f5698e516ced4ddd633d
+
+kaggle competitions list
+
+-- sudo apt install python3-venv
+-- python3 -m venv .venv
+-- source .venv/bin/activate
+-- pip install kaggle pandas
